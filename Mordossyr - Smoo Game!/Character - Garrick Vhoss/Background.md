@@ -79,31 +79,36 @@ Whenever I wish to stablish peace:
 
 
 1. What is your character’s fatal flaw?
-	 - He thinks that giving up on using a sword will heal him of the self-induced guilt he is carrying. In reality. it isn't helping at all and he misses using the sword, just doesn't want to admit it himself
+	 - He wants to give a chance to everyone he meets, regardless of however bad they are, he wants to converse and listen to their opinions and points first. Sometimes, it gets him in trouble, but other times it actually redeems his adversary
 
 2. Is there anyone your character would give up everything for, no questions asked? Have they ever done it in the past? If yes, what did it cost them?
-	- Right now, no one. If given the opportunity, he will bring his daughter back, by any means possible
+	- There are two, his wife, and their daughter
+	- He tried to pray to his deity, if it will be possible to take his life to return his and his wife's back to mortal plane. He got no answers, and there is no way a mortal can bring a dead soul back
 
 3. An object/pursuit that signifies absolute fulfilment of their existence in this world. What price have they paid so far to go down that path?
-	- He wants to redeem himself. He still hears screams of those who he murdered in cold blood when he sleeps. specially after the death of his loved ones.
+	- Nowadays, they live to guide others, towards a path where no redemption is required down the line. A moral and just path.
 
 4. A thought that surfaces only in solitude, maybe while staring at the night sky or at the rain?
-	- Maybe whatever has happened to him is Deity's way of punishing him for his sins
+	- What could they be doing if his family was together. Maybe celebrating life, back at the farm, eating fresh and watching their daughter grow
 
 5. What is something your character wants people to believe about them that isn’t quite true?
-	- Same as first answer 
+	- Most of the younger folks he meets, starts looking up towards him, and follow his path. They aren't aware though, that his previous life was something he is still ashamed of
 
 6. A debt you intend to collect some day
-	- Rather, confront the family folks he murdered as a sell sword, and apologise
+	- Two debts, teach *Baron Thorne* a lesson before he is succumbed to death, and make sure the noble who took his wife's life has a painful death.
+	- If possible, he would prefer to converse and have their last thoughts before they meet their maker
 
 7. Have you ever watched someone suffer (helpless or not)? How did you respond?
-	- Yes. I killed them without a thought in my mind
+	- Yes, his wife/parents when their past finally caught up to them
+	- He turned his head and ran away, because it was their last wish, to keep *Lyra* safe
+	- He eventually failed in that as well
 
 8. One moment you wish you could fix if you could go back in time.
-	- Stop my daughter from going on that trip
+	- Maybe if he could stop his younger self in becoming a sellsword
+	- Only if he could told himself to hide his tracks better instead of just staying at his parents' farmland with his wife
 
 9. The best compliment you have ever received.
-	- "You are a natural born killer", when I was working as a sell sword?
+	- "You are the best Dad in the world, not because you provide me with everything, but because you try your best to do so" - Lyra
 
 10. Something/someone you have never forgiven. If yes, why?
-	- Myself, for sending my daughter to that expedition
+	- The nobleman who decided that facing a taboo was worse than the life of the citizens of this continent
