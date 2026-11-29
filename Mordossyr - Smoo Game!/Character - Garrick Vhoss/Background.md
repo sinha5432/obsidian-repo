@@ -9,7 +9,6 @@
 	- **_Wisdom._** Your heart and mind must stay clear, for eventually you will be forced to admit defeat. While every creature can be redeemed, some are so far along the path of evil that you have no choice but to end their lives for the greater good. Any such action must be carefully weighed and the consequences fully understood, but once you have made the decision, follow through with it knowing your path is just.
 		- Realised it when he lost his daughter, wanted to kill Vos guy, but rejected it
 
-FLUSH THESE THREE OUT AS A SINGLE COMMAND, ONE LINE, WHICH I THINK ABOUT AND REPEAT TO MYSELF ON DAILY BASIS
 
 Whenever I wish to stablish peace:
 - Peace: One shall not draw a blade where a kind word may yet avert bloodshed.
