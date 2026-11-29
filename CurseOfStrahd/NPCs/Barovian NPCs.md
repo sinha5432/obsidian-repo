@@ -18,3 +18,4 @@
 	- Betrothed to Doru
 	- Went missing when she tried to go to Valaki to request for help
 	- Is actually captured by Strahd who is keeping her in her mansion
+	- Test
