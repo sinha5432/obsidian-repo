@@ -74,7 +74,7 @@ Each time the players emerge from the wall of fog around Barovia, they must make
 ## Ruling:
 **_Undead Fortitude (1/day)._** If damage reduces the zombie to 0 hit points, the zombie drops to 1 hit point instead. The zombie can’t use this ability if the damage is radiant or from a critical hit, if the damage taken is 15 or more, or if it had only 1 hit point remaining.
 
-***Paralyze Alternative:*** While Dazed you grant enemies combat advantage, you can only take a move, an action, or a bonus action (choose one of the three), and you cannot take reactions.
+***Paralyze/Stunned Alternative:*** While Dazed you grant enemies combat advantage, you can only take a move, an action, or a bonus action (choose one of the three), and you cannot take reactions.
 
 
 ## Current Burgomasters:
