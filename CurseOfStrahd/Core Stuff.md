@@ -69,3 +69,9 @@ Strahd’s vampiric brides gather and organize their intelligence:
 
 
 Each time the players emerge from the wall of fog around Barovia, they must make a DC 5 Constitution saving throw or take 1 level of exhaustion, as the fog saps their energy and drains their life force. (The DC increases by 5 each time that the players pass through the fog again, and resets on a long rest.)
+
+
+## Current Burgomasters:
+
+- Baron Vargas Vallakovich and Lady Fiona Wachter of Vallaki
+- Burgomaster Dmitri Krezkov of Krezk.
