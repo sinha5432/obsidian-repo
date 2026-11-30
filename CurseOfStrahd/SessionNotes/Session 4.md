@@ -49,5 +49,13 @@ Dalvan's hand holding the compass is splayed out in the direction of a nearby tr
 *5 hours* from here, they reach Village of Barovia
 
 
+
+### Combat
+
+- First Wave:
+	- 5x Zombies
+- Second Wave:
+	- 2x Zombies
+	- 2x Ghouls
 	
 	

@@ -1,4 +1,8 @@
 
+![[Barovian NPCs-1796054081694.webp|284x361]]
+
+
+
 - Ismark:
 	- Grandson of Ismark the Great
 	- Convinced others to stay back and fight Strahd's horde
@@ -11,7 +15,7 @@
 		- at 1x the price of those who supported him at tavern
 		- at 5x the price to those who supported Ismark
 	- Can buy things from players, but will give less money
-	- At his shop, with Parriwimple, his servant
+	- At his shop, with Parriwimple, his servant (Parriwimple: Berserker with a Spear, stats on webpage)
 	- ![[Barovian NPCs-1796052889824.webp|210x297]]
 - Mary:
 	- Lost her daughter Gertruda

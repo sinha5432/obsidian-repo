@@ -71,6 +71,12 @@ Strahd’s vampiric brides gather and organize their intelligence:
 Each time the players emerge from the wall of fog around Barovia, they must make a DC 5 Constitution saving throw or take 1 level of exhaustion, as the fog saps their energy and drains their life force. (The DC increases by 5 each time that the players pass through the fog again, and resets on a long rest.)
 
 
+## Ruling:
+**_Undead Fortitude (1/day)._** If damage reduces the zombie to 0 hit points, the zombie drops to 1 hit point instead. The zombie can’t use this ability if the damage is radiant or from a critical hit, if the damage taken is 15 or more, or if it had only 1 hit point remaining.
+
+***Paralyze Alternative:*** While Dazed you grant enemies combat advantage, you can only take a move, an action, or a bonus action (choose one of the three), and you cannot take reactions.
+
+
 ## Current Burgomasters:
 
 - Baron Vargas Vallakovich and Lady Fiona Wachter of Vallaki
