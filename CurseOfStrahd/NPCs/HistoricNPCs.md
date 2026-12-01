@@ -260,9 +260,9 @@ First three became **the ladies three**
 
 
 **Rahadin**:
-- exiled dusk elf son of Prince Erevan Löwenhart
+- Exiled dusk elf son of Prince Erevan Löwenhart
 - Helped King Barov conquer the Dark elves
-- BEcame Strahd's most trusterd advisors, tried to distract strahd from Patrina by seeking out other women
+- Became Strahd's most trusterd advisors, tried to distract strahd from Patrina by seeking out other women
 - Became chamberlain of the Castle Ravenloft
 - Is loyal servant of Strahd, would give his life for him
 - Took care of Strahd's wives when they turned to vampire spawn

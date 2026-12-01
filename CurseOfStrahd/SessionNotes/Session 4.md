@@ -64,6 +64,6 @@ Dalvan's hand holding the compass is splayed out in the direction of a nearby tr
 	- 2x [Ghouls](https://5e.tools/bestiary/ghoul-mm.html) - Tries to climb over it
 - Third Wave: (at 7th round of combat, or earlier if things looks bad)
 	- a wight
-	- a zombie plague spreader - Balance damage using text on page
+	- a [zombie plague spreader](https://5e.tools/bestiary.html#zombie%20plague%20spreader_vrgr) - Balance damage using text on page
 	
 	
