@@ -270,7 +270,8 @@ First three became **the ladies three**
 - Strahd shared with him the secrets of the Fanes, the Heart of Sorrow, and the coming Grand Conjunction later
 - Announced return of his master to the Valley, said The Village of Barovia got just 90 days to make peace with their God and will face Strahd's wrath
 - Vallaki closed their gates with this news, started hosting weekly festivals
-
+- ![[HistoricNPCs-1796142685913.webp|182x226]]
+- ![[HistoricNPCs-1796142823509.webp|192x108]]
 
 **Artimus**:
 - Brilliant architect who designed part of castle Ravencloft after Amber temple
