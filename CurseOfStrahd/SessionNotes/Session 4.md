@@ -7,6 +7,16 @@
 - Zombie's siege has lasted 6 days thus far, with the undead crashing against crude village fortifications night after night.
 - many who remained have turned on Ismark, blaming him for dissuading them from fleeing for safety weeks before
 
+
+
+#### Story Beats
+1. They wake up in tower, meeting with new character
+2. They start travelling on road
+3. They reach the gates - two miles long and takes forty minutes.
+4. A pack of wolves seem to be running parallel to them in woods
+5. Distracted by Dalvan Corpse encounter - after going further through the gates
+6. The Village of Barovia - one mile and twenty minutes after departing Dalvan's corpse
+
 When they travel on old Svalich Roads:
 
 ```
