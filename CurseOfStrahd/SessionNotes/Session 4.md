@@ -12,7 +12,7 @@
 #### Story Beats
 1. They wake up in tower, meeting with new character
 2. They start travelling on road
-3. They reach the gates - two miles long and takes forty minutes.
+3. They reach the gates - two miles long and takes forty minutes
 4. A pack of wolves seem to be running parallel to them in woods
 5. Distracted by Dalvan Corpse encounter - after going further through the gates
 6. The Village of Barovia - one mile and twenty minutes after departing Dalvan's corpse
@@ -42,7 +42,13 @@ Towering trees, whose tops are lost in heavy gray mist, block out all but a deat
 
 They will find Corpse of *Dalvan Olensky* there
 
+
+```
+The foul scent leads you toa human corpse half•bur• ied in the underbrush about fifteen feet from the road. The young man appears to be a commoner. His muddy clothes are torn and raked with Claw marks. Crows have been at the body, which is surrounded by the paw prints. The man has Obviously been dead for several days. He holds an tarnished copper compass.
+```
 *READ [here](https://eidolonpublishing.com/adventures/curse-of-strahd-reloaded/welcome-to-barovia#b3-svalich-woods) FORE MORE CONTEXT*
+
+Dalvan's hand holding the compass is splayed out in the direction of a nearby tree, which bears thirteen tally marks and an arrow that points deeper into the woods, along what seems to be a well-traveled footpath.
 
 
 Dalvan's hand holding the compass is splayed out in the direction of a nearby tree, which bears 
