@@ -1,39 +1,40 @@
 - We woke up on cold stone with very stiff legs
-- All I remember is seeing my name before everything went Dark
-- We see a light in distant, everyone eventually starts walking towards it
-- We seem to have our belongings
+- All we remember is seeing my name before everything went Dark
+- We see a light in distant, everyone eventually starts walking towards it, We seem to have our belongings
 - We have been lying there for a while, but we don't feel hungry
+- We being to start walking towards the light
 - Light doesn't seem to come closer, but walls start flanking us
-- It seems autumn?
+- It seems like the season of autumn just based on the temperature 
 - Waiting at threshold are other people just like us, with confusion, standing in front of a massive door etched with tree
 - We introduce ourselves, and approach the door, Cylla pushes it
 - The door seems to be made up of Bone, and similar things
+- Inside, we find an eldritch tree
 - We inspect, around the eldritch tree, realise that there is a bowl full of blood
 - Antioch and Cylla touch the tree, Cylla makes it out, but Antioch is absorbed in tree, the Crown is replaced by his face
 - We try to pull Antioch out, but fail because it seems he has been fused by the tree
 - We give up on that, suspecting it might behead Antioch, and ask Rex to put a few drops of blood in the bowl
 - Eugene suggests we all should make a blood sacrifice
 - We hear a voice when we put blood in the bowl, and an echo in our head
-- Rex makes a char saving throw, and saves it, hears mumbling whispers when it happens
-- Garrick does the same, fails Charisma saving throw, and gets enveloped by the red ooze present in bowl
-- Eugene, Cylla and Rex also gives in and touches the liquid to get enveloped by it, and makes contact with Antioch as well, trying to connect the liquid to him as well
-- Basin starts overflowing, Rex notices this fog which starts to surround this ruined court and stars being to Dim
+- Rex makes the blood sacrifice, had to make a charisma saving throw, and saves it, hears mumbling whispers when it happens
+- Garrick does the same, fails Charisma saving throw, and gets enveloped by the red blood-like ooze present in bowl
+- Eugene, Cylla and Rex also give in and touches the liquid to get enveloped by it, and makes contact with Antioch as well, trying to connect the liquid to him
+- Basin starts overflowing, Rex as last person there, notices this fog which starts to surround this ruined court and stars being to Dim
 
 ---------------- **INTERMISSION** ---------------------
 
 - We open our eyes in front of another door
-- it opens, are presented with a familiar place, not sure why, its uncanny
+- it opens, and we are presented with a familiar place, not sure why, its uncanny
 - We venture forwards...it looks, similar to Cyndos, somehow, almost like pieces of a puzzle randomly put together
-- Rex puts his hand on the door handle and finds his house...but not quite so, like a future version of his house, which he was planning to do so with his wife, but never got to it, he gets emotional
-- Everyone other than Cylla decides to do the same, and it takes them to the memory of our partners, Garrick steps away and 
+- Rex puts his hand on a door handle nearby, and finds his house...but not quite so, like a future version of his house, which he was planning to do so with his wife, but never got to it, he gets emotional looking at it
+- Everyone other than Cylla decides to do the same, for everyone else it seems to be a normal house
 - Antioch thinks of Wilfred and makes a silent vow to himself promising that he will be better
-- Cylla realises she doesnt have her locket anymore, and Garrick comforts her
+- Cylla realises she doesn't have her locket anymore, and Garrick comforts her. She realises she is showing her vulnerable side, and stops herself. Still she goes out and finds a stone of similar size/weight of the locket to keep her comfort
 - Eugene reminds us that this is a fabrication, an illusion and someone looked into our minds to construct this
-- We all smell something baking and hear good music and smell, Rex immediately goes inside the house, GArrick goes inside as well, and with his Divine Sense, he smells that something burnt here recently
-- Rex finds her wife there, and says "you are not her" and starts looking for signs, Garrick notices a chain at her ankles and points it out to Rex
-- Rex tried to break the chains, but fails to do so, Sakura (Rex's wife) looks at him and says not to worry about it, she got everything she needs here
-- Rex tries to break the chains, he rages, while Garrick tries make him understand, and Sakura tries to say she is at peace here
+- We all smell something baking and hear good music, Rex immediately goes inside the house, Garrick goes inside as well, and with his Divine Sense, he smells that something burnt here recently
+- Rex finds her wife there, and despite every other evidence pointing to something else, he says "you are not her" and starts looking for signs, Garrick notices a chain at her ankles and points it out to Rex
+- Rex tries to break the chains, but fails to do so, Sakura (Rex's wife) looks at him and says not to worry about it, she got everything she needs here
+- Rex tries to break the chains again and again, he rages, while Garrick tries make him understand, and Sakura tries to say she is at peace here
 - After a heartfelt convo, Sakura fades away into dust of gold, being carried by winds
-- We move forward, and find Garrick's tower.
+- We move forward from this how, and soon find a tower from Eugene's past.
 
 ---------------- **SESSION END** ---------------------
