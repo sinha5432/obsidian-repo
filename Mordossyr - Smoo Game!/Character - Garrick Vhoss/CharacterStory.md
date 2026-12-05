@@ -13,7 +13,7 @@
 Whenever I wish to stablish peace:
 - **Peace**: One shall not draw a blade where a kind word may yet avert bloodshed.
 - **Patience**: One must be granted the time to change, for rivers can take years to carve the mountains
-- **Wisdom**: One shall never let compassion cloud judgement, nor vengeance guide my hand
+- **Wisdom**: One shall never let compassion cloud judgement, nor vengeance guide their hand
 
 
 

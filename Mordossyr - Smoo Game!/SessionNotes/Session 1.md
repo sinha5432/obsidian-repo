@@ -1,5 +1,4 @@
-- Waking up on cold stone
-- Stiffed legs?
+- We woke up on cold stone with very stiff legs
 - All I remember is seeing my name before everything went Dark
 - We see a light in distant, everyone eventually starts walking towards it
 - We seem to have our belongings
@@ -20,6 +19,21 @@
 - Eugene, Cylla and Rex also gives in and touches the liquid to get enveloped by it, and makes contact with Antioch as well, trying to connect the liquid to him as well
 - Basin starts overflowing, Rex notices this fog which starts to surround this ruined court and stars being to Dim
 
----------------- BREAK ---------------------
+---------------- **INTERMISSION** ---------------------
 
+- We open our eyes in front of another door
+- it opens, are presented with a familiar place, not sure why, its uncanny
+- We venture forwards...it looks, similar to Cyndos, somehow, almost like pieces of a puzzle randomly put together
+- Rex puts his hand on the door handle and finds his house...but not quite so, like a future version of his house, which he was planning to do so with his wife, but never got to it, he gets emotional
+- Everyone other than Cylla decides to do the same, and it takes them to the memory of our partners, Garrick steps away and 
+- Antioch thinks of Wilfred and makes a silent vow to himself promising that he will be better
+- Cylla realises she doesnt have her locket anymore, and Garrick comforts her
+- Eugene reminds us that this is a fabrication, an illusion and someone looked into our minds to construct this
+- We all smell something baking and hear good music and smell, Rex immediately goes inside the house, GArrick goes inside as well, and with his Divine Sense, he smells that something burnt here recently
+- Rex finds her wife there, and says "you are not her" and starts looking for signs, Garrick notices a chain at her ankles and points it out to Rex
+- Rex tried to break the chains, but fails to do so, Sakura (Rex's wife) looks at him and says not to worry about it, she got everything she needs here
+- Rex tries to break the chains, he rages, while Garrick tries make him understand, and Sakura tries to say she is at peace here
+- After a heartfelt convo, Sakura fades away into dust of gold, being carried by winds
+- We move forward, and find Garrick's tower.
 
+---------------- **SESSION END** ---------------------
