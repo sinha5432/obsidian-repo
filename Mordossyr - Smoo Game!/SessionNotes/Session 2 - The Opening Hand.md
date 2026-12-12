@@ -1,53 +1,56 @@
 - We enter the Eugene's place/tower, Eugene goes inside
 - Antioch etches "Antioch was here" in one of the nearby wood, and follows Eugene
-- We all follow him, notice that the place doesnt seem as old as Eugene expected
-- There is someone downstairs scribbling something on paper
-- Its a reflection of himself, but younger, and tells Eugene we have work to do
-- They start to go through papers, but it isnt legible, two woman approaches them
-- Younger one is worries, older one doesnt seem that worried
-- younger one placed a paper on table, saying deceased, and claims her mother is alive, and asks Eugene to record her
-- Older women says not to bother with it, and not to marked
-- Younger Eugene remarks the importance of their work and says older Eugene did this to protect her, says "He will respect her decision again"
+- We all follow Eugene, and notice that the place doesn't seem as old as Eugene expected
+- A younger reflection of Eugene is downstairs scribbling something on paper, says we have work to do
+- They start to go through papers, but they aren't muich legible
+- Soon, two woman approaches them, one younger and another relatively old
+- Younger looks worried than the older one, who is calm
+- younger one places a paper on table, saying deceased, claims her mother is alive, and asks Eugene to record her in ledgers
+- The Older women says not to bother with it, and she does not wish to be marked
+- Younger Eugene remarks the importance of their work, older Eugene replies that he did this to protect her, "He will respect her decision again"
 - Younger woman continues to urge older Eugene to mark her mother
-- Until then
-	- Cylla is looking for her or Kerryptus' name in scrolls
+- Simultaneously, Cylla and  
+	- Cylla was looking for her or Karybdys' name in scrolls
 	- Rex is trying to find records from 24 years ago
-	- Two records stand out, they look at it
-- A lot of redacted text is present, most of them are illegible
-- Garrick tried to look for someone else, other than themselves and the characters from Eugene's story, only to find only Eugene's desk is the one which feels present, everything else feels blurry and distant, and no one else is there
-- Antioch tried to find what wood is the scroll rack made up of, its ridges looks man-made, and fake, probably Plywood
-- Eugene continues to argue with his younger self on topics of whats right and whats a moral thing to do
-- The ladies leave, keeping mother's name out of the ledgers
-- Rex asks Eugene, how can a paper decide if someone is alive, and presents what he found in the scrolls previously, and so does Cylla
-- Antioch also find a scroll which felt, slightly jutting out, and finds some 
-- All the scrolls have Eugene's writing, but it doesnt make sense and he couldnt have written these texts
-- Garrick also tried to look for any records, but nothing stands out to him, as everything looks cryptic and as if written in symbols
-- It appears as if Eugene's younger self gathered these circulars and modified them?
-- Scrolls starts falling over and open on the page stamped with "Deceased" , all records of people forgotten by the ledger, as if all the people who were forgotten have come back
-- Younger Eugene looses sight of Older one, as if he is invisible, and starts to panic, he golds on to his throat as if something suffocating him, pleading and to leave him, until only spine and skull are left
-- They all start transforming into hostile creatures, looking weird skin like beings
-- They attack us! both emotionally and physically
-- After we dispatch of them, eugene's younger self sayd he souhld've done better
-- The pages, which attacked us, left some pages for us, which we pick up
+	- Two records stand out, they try to read them
+	- A lot of redacted text is present, most of them are illegible
 
------ INTERMISSION -----
+- Garrick tries to look for someone else, other than themselves and the characters from Eugene's story, only to find that Eugene's desk is the only one which feels present, everything else feels blurry and distant, and no one else is there
+
+- Antioch tries to find what wood is the scroll rack made up of, its ridges looks man-made, and fake, probably Plywood?
+- Eugene continues to argue with his younger self on topics of what's right and what's a moral thing to do
+- The ladies leave. Their mother's name stays out of the ledgers
+- Rex asks Eugene, how can a paper decide if someone is alive, and presents what he found in the scrolls previously, and so does Cylla
+- Antioch also notices a scroll which felt, slightly jutting out. He picks it up and attempts to read it
+- All the scrolls have Eugene's writing, but it doesn't make sense and he never wrote those texts
+- Garrick also tries to look for any records, but nothing stands out to him, as everything looks cryptic and as if written in symbols
+- It appears as if Eugene's younger self gathered these circulars and modified them
+- Soon, scrolls starts falling over and open on the page stamped with "Deceased" , all records of people forgotten by the ledger, as if all the people who were forgotten have come back
+- Younger Eugene loses sight of the older one, as if he is invisible, and starts to panic. He holds on to his throat as if something is suffocating him, pleading and to leave him, until only spine and skull are left
+- All of them, including the scrolls, start transforming into hostile creatures, looking like weird skin like beings
+- They attack us! both emotionally and physically
+- After we dispatch of them, Eugene's younger self says he should've done better
+- The pages which attacked us, left a few texts for us, which we pick up and attempt to read
+
+--------------------- INTERMISSION ---------------------
 
 - We walk out of the tower, everyone with their own thoughts and worries
-- We walk ahead, and notice the Shadowfenn area
-- We notice younger Antioch, younger children, Neil and Sophia, addressing them and talking with them
+- Further down the road, we notice a Shadowfenn area
+- There, we see a younger Antioch, talking with two children, Neil and Sophia, addressing them and teaching them on how to take care of a Garden
 - Younger Antioch turns towards us and asks us, we should know our job
-	- Children dont acknowledge our presence
+- The Children don't acknowledge our presence
 - Check the trees for moulds/bugs, dont pull anything you shouldn't required removing
 - Younger and Older Antioch have a conversation, about children, and family
-- We have 4 bells to supper, we have tasks to complete around this Garden
-	- It might buy Antioch bit more time
+- We have 4 bells to supper, we have tasks to complete around this Garden, as it will buy Antioch bit more time here
+- Our tasks are:
 	- Inspect the leaves for signs of mould or disease
 	- Search beneath the leaves for insects and their nests
 	- Identify which plants are affected and which can be saved
 	- Remove the infestation without damaging the healthy plants
+
 - Everything in this Garden seems tooo perfect, every fruit, branch and leaf looks the same
-- Antioch starts following one of the children, Neil, who looks towards Sophia, says that he takes weeks to find one, and Antioch is not happy
-- something feels wrong with the children as they claim, they aren't able to feel Nature anymore
+- Antioch starts following one of the children, Neil, who looks towards Sophia, says that he takes weeks to find one, and younger Antioch is not happy
+- something feels wrong with the children as they claim, they aren't able to feel Nature anymore, to take care of this Garden
 - While we try to buy time, Antioch has a conversion with is younger self about a leaf which represents him, which he can restore
 - Younger Antioch tries to make our Antioch choose among his two children, on who will inherit his abilities as they start bickering about who should get it
 - after assuring his children that he loves them both, Antioch finally crushes the leaf, , leaving a dull colour on this artifact

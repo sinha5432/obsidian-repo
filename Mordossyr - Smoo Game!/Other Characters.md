@@ -15,5 +15,6 @@ Neil
 
 
 Aana
-- Cila - Tiefling Fighter
+- Cylla - Tiefling Fighter
 - Warrens
+- Karybdys 
