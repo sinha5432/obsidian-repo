@@ -29,3 +29,34 @@
 - They attack us! both emotionally and physically
 - After we dispatch of them, eugene's younger self sayd he souhld've done better
 - The pages, which attacked us, left some pages for us, which we pick up
+
+----- INTERMISSION -----
+
+- We walk out of the tower, everyone with their own thoughts and worries
+- We walk ahead, and notice the Shadowfenn area
+- We notice younger Antioch, younger children, Neil and Sophia, addressing them and talking with them
+- Younger Antioch turns towards us and asks us, we should know our job
+	- Children dont acknowledge our presence
+- Check the trees for moulds/bugs, dont pull anything you shouldn't required removing
+- Younger and Older Antioch have a conversation, about children, and family
+- We have 4 bells to supper, we have tasks to complete around this Garden
+	- It might buy Antioch bit more time
+	- Inspect the leaves for signs of mould or disease
+	- Search beneath the leaves for insects and their nests
+	- Identify which plants are affected and which can be saved
+	- Remove the infestation without damaging the healthy plants
+- Everything in this Garden seems tooo perfect, every fruit, branch and leaf looks the same
+- Antioch starts following one of the children, Neil, who looks towards Sophia, says that he takes weeks to find one, and Antioch is not happy
+- something feels wrong with the children as they claim, they aren't able to feel Nature anymore
+- While we try to buy time, Antioch has a conversion with is younger self about a leaf which represents him, which he can restore
+- Younger Antioch tries to make our Antioch choose among his two children, on who will inherit his abilities as they start bickering about who should get it
+- after assuring his children that he loves them both, Antioch finally crushes the leaf, , leaving a dull colour on this artifact
+- Antioch steps outside of the house, with Sophia and Neil, and we notice that the perfect Orchard has started to fade and rot
+- The light starts dimming, and the leaf with power now has turned into a crystal pomegranate seed, with an inscription on it with Antioch's choice
+- We arrive what seems to be a small house on a beach, but there isn't any ocean/sea nearby which we can see....The house isnt familiar to any of us
+- Cylla recognises the interior of this place as the place she used to live before coming here, and notices Karryptuses's locket and journal there behind a glass
+- She immediately goes for the locket, but glass doesn't budge
+- An unfamiliar new voice suggests she can have either the present thing, amulet of Karybdus, or the past memory, the journal which has her memories 
+- Everyone notices that water is seeping through the floor, and Cylla needs to make her choice while we attempt to give her more time
+- Cylla tries to discuss this with her friends, Garric suggests Carryptus, and Cylla and Garric both take damage because its her own choice
+- Cylla chooses the Journal
