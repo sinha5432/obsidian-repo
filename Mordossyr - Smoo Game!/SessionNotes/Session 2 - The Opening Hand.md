@@ -1,0 +1,31 @@
+- We enter the Eugene's place/tower, Eugene goes inside
+- Antioch etches "Antioch was here" in one of the nearby wood, and follows Eugene
+- We all follow him, notice that the place doesnt seem as old as Eugene expected
+- There is someone downstairs scribbling something on paper
+- Its a reflection of himself, but younger, and tells Eugene we have work to do
+- They start to go through papers, but it isnt legible, two woman approaches them
+- Younger one is worries, older one doesnt seem that worried
+- younger one placed a paper on table, saying deceased, and claims her mother is alive, and asks Eugene to record her
+- Older women says not to bother with it, and not to marked
+- Younger Eugene remarks the importance of their work and says older Eugene did this to protect her, says "He will respect her decision again"
+- Younger woman continues to urge older Eugene to mark her mother
+- Until then
+	- Cylla is looking for her or Kerryptus' name in scrolls
+	- Rex is trying to find records from 24 years ago
+	- Two records stand out, they look at it
+- A lot of redacted text is present, most of them are illegible
+- Garrick tried to look for someone else, other than themselves and the characters from Eugene's story, only to find only Eugene's desk is the one which feels present, everything else feels blurry and distant, and no one else is there
+- Antioch tried to find what wood is the scroll rack made up of, its ridges looks man-made, and fake, probably Plywood
+- Eugene continues to argue with his younger self on topics of whats right and whats a moral thing to do
+- The ladies leave, keeping mother's name out of the ledgers
+- Rex asks Eugene, how can a paper decide if someone is alive, and presents what he found in the scrolls previously, and so does Cylla
+- Antioch also find a scroll which felt, slightly jutting out, and finds some 
+- All the scrolls have Eugene's writing, but it doesnt make sense and he couldnt have written these texts
+- Garrick also tried to look for any records, but nothing stands out to him, as everything looks cryptic and as if written in symbols
+- It appears as if Eugene's younger self gathered these circulars and modified them?
+- Scrolls starts falling over and open on the page stamped with "Deceased" , all records of people forgotten by the ledger, as if all the people who were forgotten have come back
+- Younger Eugene looses sight of Older one, as if he is invisible, and starts to panic, he golds on to his throat as if something suffocating him, pleading and to leave him, until only spine and skull are left
+- They all start transforming into hostile creatures, looking weird skin like beings
+- They attack us! both emotionally and physically
+- After we dispatch of them, eugene's younger self sayd he souhld've done better
+- The pages, which attacked us, left some pages for us, which we pick up
