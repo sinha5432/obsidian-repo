@@ -16,7 +16,6 @@
 	- A lot of redacted text is present, most of them are illegible
 
 - Garrick tries to look for someone else, other than themselves and the characters from Eugene's story, only to find that Eugene's desk is the only one which feels present, everything else feels blurry and distant, and no one else is there
-
 - Antioch tries to find what wood is the scroll rack made up of, its ridges looks man-made, and fake, probably Plywood?
 - Eugene continues to argue with his younger self on topics of what's right and what's a moral thing to do
 - The ladies leave. Their mother's name stays out of the ledgers
@@ -32,7 +31,7 @@
 - After we dispatch of them, Eugene's younger self says he should've done better
 - The pages which attacked us, left a few texts for us, which we pick up and attempt to read
 
---------------------- INTERMISSION ---------------------
+--------------------- **INTERMISSION** ---------------------
 
 - We walk out of the tower, everyone with their own thoughts and worries
 - Further down the road, we notice a Shadowfenn area
@@ -48,18 +47,20 @@
 	- Identify which plants are affected and which can be saved
 	- Remove the infestation without damaging the healthy plants
 
-- Everything in this Garden seems tooo perfect, every fruit, branch and leaf looks the same
+- Everything in this Garden seems too perfect, every fruit, branch and leaf looks the same
 - Antioch starts following one of the children, Neil, who looks towards Sophia, says that he takes weeks to find one, and younger Antioch is not happy
 - something feels wrong with the children as they claim, they aren't able to feel Nature anymore, to take care of this Garden
-- While we try to buy time, Antioch has a conversion with is younger self about a leaf which represents him, which he can restore
-- Younger Antioch tries to make our Antioch choose among his two children, on who will inherit his abilities as they start bickering about who should get it
-- after assuring his children that he loves them both, Antioch finally crushes the leaf, , leaving a dull colour on this artifact
-- Antioch steps outside of the house, with Sophia and Neil, and we notice that the perfect Orchard has started to fade and rot
+- While we try to buy time, Antioch has a conversion with is younger self about a leaf which represents him, and contains his own abilities and connection with Nature
+- Younger Antioch tries to make our Antioch choose among his two children, on who will inherit his abilities as the children start bickering about who should get it
+- After assuring his children that he loves them both, Antioch finally crushes the leaf, leaving a dull colour on this artifact
+- He steps outside of the house, with Sophia and Neil, and we notice that the perfect Orchard has started to fade and rot
 - The light starts dimming, and the leaf with power now has turned into a crystal pomegranate seed, with an inscription on it with Antioch's choice
-- We arrive what seems to be a small house on a beach, but there isn't any ocean/sea nearby which we can see....The house isnt familiar to any of us
-- Cylla recognises the interior of this place as the place she used to live before coming here, and notices Karryptuses's locket and journal there behind a glass
+- We move ahead and arrive what seems to be a small house on a beach, but there isn't any ocean/sea nearby which we can see....The house isn't familiar to any of us
+- Cylla recognises the interior of this place as the place she used to live before coming here, and notices Karybdys's locket and journal there behind a glass
 - She immediately goes for the locket, but glass doesn't budge
 - An unfamiliar new voice suggests she can have either the present thing, amulet of Karybdus, or the past memory, the journal which has her memories 
-- Everyone notices that water is seeping through the floor, and Cylla needs to make her choice while we attempt to give her more time
-- Cylla tries to discuss this with her friends, Garric suggests Carryptus, and Cylla and Garric both take damage because its her own choice
-- Cylla chooses the Journal
+- Everyone notices that water is seeping through the floor, and Cylla needs to make her choice while we attempt to give her more time by attempting to stop water
+- Cylla tries to discuss this with her friends, Antioch suggests it should be her own choice and Cylla asks her stone back from him
+- Garric suggests Karybdus, and Cylla and Garric both take psychic damage as it should be her own choice
+- Cylla, running out of time, after apologising to Karybdus, chooses the Journal, and we move ahead
+--------------------- **SESSION END** ---------------------
