@@ -110,3 +110,4 @@ The double doors swing open to reveal a Sleek, black Carriage fitted with glass 
 		- John Crowley
 			- 
 		- Aubron Starflower
+- The hanged one
