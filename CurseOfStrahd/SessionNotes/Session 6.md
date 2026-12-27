@@ -54,3 +54,8 @@ If told that Ireena and the players intend to leave, Donavich suggests the Abbey
 
 - Ireena leaves of Lugdana's knoll, Ismark asks players to find her
 	- Suggests to check lugdana's knoll first - one of Ireena's favorite spots around the village—and provides brief directions to get there.
+
+**Ireena's stat**: 
+using the base stat block of a **noble**, and carries a light crossbow (+3 to hit, range 80/320 ft., one target. _Hit:_ 5 (1d8 + 1) piercing damage). She also has the Healer (Player's Handbook, p. 167) feat, and begins with two _healer's kits_.
+
+She begins with additional proficiencies in History, Investigation, Medicine, Perception, and Stealth, and proficiency in Dexterity saving throws. When she first joins the party at 3rd level, she has 25 (5d8) hit points.
