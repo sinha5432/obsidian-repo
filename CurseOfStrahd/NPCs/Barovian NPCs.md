@@ -39,3 +39,19 @@
 
 - Doru:
 	- ![[Barovian NPCs-1798367445906.webp|193x234]]
+
+
+**Ireena's stash:**
+
+The chest contains a silver bracelet set with gemstones, a pressed aster flower, a wooden charm in the shape of the yarrow flower on a leather cord, and a handkerchief with floral patterns.
+
+The flower (which Ireena found and her mother pressed), 
+charm (which Ireena's mother wore as an apprentice to the town's healer),
+and handkerchief (which Ireena's mother helped her to sew) 
+
+are all mementos of Ireena's childhood with her mother. 
+The bracelet is an item that Ireena was found carrying when Kolyan found her in the Svalich Wood, which Korina kept as a memento of their "miracle child" after she learned that she could bear no more children.
+
+The silver bracelet, which is tarnished and clearly hundreds of years old, *is worth 100 gp* and bears an intricate pattern of the moon and stars along the exterior, with a moonstone gem embedded at the center of the moon and five lapis-lazuli serving as the stars
+
+On the inside of the bracelet, in tiny, elegant script, the following message is engraved in Common: "Tatyana: May you find your path, and may you find light even in the darkest places—Mother & Father."

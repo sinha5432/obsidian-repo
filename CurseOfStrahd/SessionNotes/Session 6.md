@@ -47,3 +47,10 @@ Cemetery:
 ```
 A fence ofwrought iron with a rusty gate encloses a rectangular plot Of land behind the dilapidated church. Tightly packed gravestones shrouded by fog bear the names ofsouls long passed. All Seems quiet.
 ```
+
+
+If told that Ireena and the players intend to leave, Donavich suggests the Abbey of St. Markovia in Krezk as an eventual destination. He notes it was once a bastion of good, and may yet still offer some protection.
+
+
+- Ireena leaves of Lugdana's knoll, Ismark asks players to find her
+	- Suggests to check lugdana's knoll first - one of Ireena's favorite spots around the village—and provides brief directions to get there.

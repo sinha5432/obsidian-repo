@@ -20,6 +20,7 @@
 	- Was known as **Izek Strazni**, sister of Izek Strazni
 	- Her and her brother were attacked by warewolf, which her brother defeated with the help of an Amber crystal's power
 	- She fled during the attack in woods, only to end up in Barovia and got adopted by its burgomaster
+	- **Mother**: Korina Targolova
 	
  
 - **Doru**:  
