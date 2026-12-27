@@ -16,3 +16,34 @@ A hulking silhouette steps forward from the mist—Parriwimple.
 
 SEE WEB PAGE FOR EXACT INFORMATION PARRIWIMPLE CAN GIVE
 AND PDF FOR EXACT CHURCH'S DESCRIPTION IF NEEDED
+
+
+```
+The church's undercroft has rough-hewn walls and a floor made Of damp clay and earth. Rotting wooden pil- lars strain under the weight of the wooden ceiling. Candlelight from the chapel above slips through the cracks, but there's no sign of any creature in the gloom.
+```
+
+
+Doru:
+
+![[Session 6-1798366884705.webp|427x179]]
+
+
+### Things Doru can share if left alive:
+
+
+  
+**Born from Death**: Most of a vampire's victims become vampire spawn-ravenous creatures with a vampire's hunger for blood, but under the control of the vampire that created them. 
+
+If a true vampire allows a spawn to draw blood from its own body, the spawn transforms into a true vampire no longer under its master's control. Few vampires are willing to relinquish their control in this manner. Vampire spawn become free-willed when their creator dies.
+  
+**Chained to the Grave.** : Every vampire remains bound to its coffin, crypt, or grave site, where it must rest by day. If a vampire didn't receive a formal burial, it must lie beneath a foot of earth at the place of its transition to undeath. A vampire can move its place of burial by transporting its coffin or a significant amount of grave dirt to another location. Some vampires set up multiple resting places this way.
+
+Vampire stat block:
+https://5e.tools/bestiary.html#vampire_mm
+from this: **shapechanger**_, **regeneration**_, and **vampire weaknesses**
+
+
+Cemetery:
+```
+A fence ofwrought iron with a rusty gate encloses a rectangular plot Of land behind the dilapidated church. Tightly packed gravestones shrouded by fog bear the names ofsouls long passed. All Seems quiet.
+```

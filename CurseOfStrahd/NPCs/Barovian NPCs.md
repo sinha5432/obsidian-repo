@@ -31,3 +31,11 @@
 	- Ismark and Ireena's father
 	- An older man dressed in fine clothes, his thinning gray hair receding across his scalp, leans heavily on a cane in the door. Heavy, bloodstained bandages wrap around his stomach, forehead, and left knee.
 	- ![[Barovian NPCs-1796052324416.webp|232x186]]
+
+- Father Danovich: 
+	- City Priest
+	- ![[Barovian NPCs-1798367324846.webp|232x260]]
+
+
+- Doru:
+	- ![[Barovian NPCs-1798367445906.webp|193x234]]
