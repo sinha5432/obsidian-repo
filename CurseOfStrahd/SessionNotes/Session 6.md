@@ -59,3 +59,54 @@ If told that Ireena and the players intend to leave, Donavich suggests the Abbey
 using the base stat block of a **noble**, and carries a light crossbow (+3 to hit, range 80/320 ft., one target. _Hit:_ 5 (1d8 + 1) piercing damage). She also has the Healer (Player's Handbook, p. 167) feat, and begins with two _healer's kits_.
 
 She begins with additional proficiencies in History, Investigation, Medicine, Perception, and Stealth, and proficiency in Dexterity saving throws. When she first joins the party at 3rd level, she has 25 (5d8) hit points.
+
+
+
+---
+### TOWARDS TSER POOL
+
+- meeting with Kereza and Korga
+	- searching for the Lansten family: two parents and three young children—a girl and two boys—who went missing during the zombie attack on the village and haven’t been seen since
+- Van richten's cache
+	- 5x Zombies of Lansten Family
+	- unlocked wooden chest containing 
+		- 20 silvered crossbow bolts
+		- a light crossbow
+		- two healer’s kits
+		- two vials of holy water
+		- one potion of healing
+- Ivlis River crossroad:
+
+```
+An old wooden gallows creaks in a chill wind that blows down from the high ground to the west. A frayed length Of rope dances from its beam. The well worn road splits here, and a signpost opposite the gallows points Off in three directions: Barovia Village to the east, Tser pool to the northwest, and Ravenloft/Vallaki to the southwest.
+```
+
+- Strahd's arrival:
+	- trahd is returning from a visit to Madam Eva’s tent at the Tser Pool Encampment
+
+	- Black Carriage:
+
+```
+Even here, in the mountains, the forest and the fog are inescapable. Ahead, the dirt road splits in two, Widening toward the east. There you see patches of cobblestone, suggesting that the eastern branch was once an important thoroughfare.
+```
+
+(Perception check)
+
+- Carriage is driven by vampire spawn Escher (Doru's friend) 
+
+```
+You, pick up a faint sound of something, on a closer notice, it seems like sounds of a carriage being pulled by horses
+And as soon as you had heard it, coming from west, you notice a large black carriage drawn by two black horses approach. The horses snort puffs of steamy breath into the chill mountain air.
+
+The double doors swing open to reveal a Sleek, black Carriage fitted with glass windows and brass lanterns.
+```
+
+- LOOK AT WEBSITE ON FURTHER DESCRIPTION
+	- Player names:
+		- Miss, Avante of Clan Bloodsport
+			- As barbaric as it is, I admire your strength and ability to wield such a massive weapon
+		- Eleven
+			- I wish you were as wise as the others of your kind.  Maybe someday you can meet them if I allow.
+		- John Crowley
+			- 
+		- Aubron Starflower
