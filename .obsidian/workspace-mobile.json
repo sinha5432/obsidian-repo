@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CurseOfStrahd/NPCs/Barovian NPCs.md",
+                "file": "CurseOfStrahd/SessionNotes/Session 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Barovian NPCs"
+              "title": "Session 4"
             }
           }
         ]
@@ -175,9 +175,9 @@
   },
   "active": "b11d32b766cae85c",
   "lastOpenFiles": [
+    "CurseOfStrahd/NPCs/Barovian NPCs.md",
     "CurseOfStrahd/PCs.md",
     "CurseOfStrahd/NPCs/HistoricNPCs.md",
-    "CurseOfStrahd/NPCs/Barovian NPCs.md",
     "CurseOfStrahd/NPCs/Attachments/Barovian NPCs-1795606240153.webp",
     "CurseOfStrahd/NPCs/Attachments",
     "CurseOfStrahd/NPCs",
