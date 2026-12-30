@@ -113,3 +113,12 @@ The double doors swing open to reveal a Sleek, black Carriage fitted with glass 
 - The hanged one
 
 - The wareraven Muriel
+	- COMBAT:
+		- Greater Strix + 1x swarms of lesser strix
+		- Greater Strix: https://5e.tools/bestiary.html#manticore_mm 
+			- medium construct
+			- vuln. to fire
+			- Releases silver silver barbs as tail spikes
+		- Swarms of lesser strix: https://5e.tools/bestiary.html#swarm%20of%20ravens_mm
+			- Vuln. to fire damage
+			- Each lesser strix is an artificial “crow” slightly larger than a raven, crafted of burlap, straw, twigs, and sharp stone teeth.
