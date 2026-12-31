@@ -1,0 +1,4 @@
+- list down things which might control how you are behaving right now
+- others in relationship
+- issue of telling mom my deficiencies? 
+	- Like glasses, and health issues

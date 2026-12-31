@@ -10,4 +10,3 @@
 
 - can share stuff, but no need for you to be here for me 24x7 and unable to function without them
 - enjoy relationships for what they are as of now instead of trying to control when they might end
-- list down things which might control how you are behaving right now
