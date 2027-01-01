@@ -17,3 +17,4 @@
 - **Svalich Road** - https://youtu.be/m7tR2IJg8yg
 - **Village of Barovia** - https://youtu.be/ZOoFtJWJXL4
 - **Zombie Attack** - https://youtu.be/638-Goyg4gg
+- **Tser pool encampment** - https://youtu.be/Qx7ml1m3fuI

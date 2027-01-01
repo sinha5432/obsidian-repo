@@ -122,3 +122,25 @@ The double doors swing open to reveal a Sleek, black Carriage fitted with glass 
 		- Swarms of lesser strix: https://5e.tools/bestiary.html#swarm%20of%20ravens_mm
 			- Vuln. to fire damage
 			- Each lesser strix is an artificial “crow” slightly larger than a raven, crafted of burlap, straw, twigs, and sharp stone teeth.
+
+- MURIEL WONT REVEAL HIMSELF YET, HE WILL STAY AS BIRD AND COMMUNICATE VIA SPEAK WITH ANIMALS
+
+### Tser pool
+
+![[Session 6-1798816768177.webp|446x251]]
+
+
+```
+The road gradually disappears and is replaced by a twisted, muddy path through the trees. 
+Deep ruts in the earth are evidence of the comings and goings of wagons.
+
+The canopy of mist and branches suddenly gives way to black clouds boiling far above.
+
+There is a clearing here, next to a river that widens to form a small lake several hundred feet across.
+
+Five colorful round tents, each ten feet in diameter, are pitched outside a ring Of four barrel-topped Wagons.
+A much larger tent stands near the shore of the lake, its sagging form lit from within.
+Near this tent, eight unbridled horses drink from the river.
+
+The mournful strains of an accordion clash with the singing of several brightly clad figures around bonfire. A footpath continues beyond this encampment, meandiring north between the river and the forest's edge.
+```

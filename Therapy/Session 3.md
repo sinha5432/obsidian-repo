@@ -1,4 +1,5 @@
 - list down things which might control how you are behaving right now
-- others in relationship
-- issue of telling mom my deficiencies? 
-	- Like glasses, and health issues
+	- others in relationship
+	- That one friend who i dont want to interact with
+	- issue of telling mom my deficiencies? 
+		- Like glasses, and health issues, finger issue
