@@ -110,6 +110,7 @@ The double doors swing open to reveal a Sleek, black Carriage fitted with glass 
 		- John Crowley
 			- 
 		- Aubron Starflower
+
 - The hanged one
 
 - The wareraven Muriel
@@ -144,3 +145,13 @@ Near this tent, eight unbridled horses drink from the river.
 
 The mournful strains of an accordion clash with the singing of several brightly clad figures around bonfire. A footpath continues beyond this encampment, meandiring north between the river and the forest's edge.
 ```
+
+
+Madam Eva's Tent:
+
+```
+Magic flames cast a reddish glow over the interior of this tent, revealing a low table covered in a black velvet cloth.
+Glints of light seem to flash from a crystal ball on the table as a hunched figure peers into its depths. As the Crone speaks, her voice Crackles like dry weeds. "At last you have arrived!" Cackling laughter bursts like mad hghtning from her withered lips
+```
+
+-  PREPARE MADAM EVA'S EPIPHETS FOR EACH PLAYER
