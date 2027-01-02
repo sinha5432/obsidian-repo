@@ -1,0 +1,5 @@
+- we depart from Cylla's place, and decide to take a short rest 
+- Successfully able to take the rest
+- Garrick chooses his Daughter instead of His wife
+- Rex gives him a hug
+- we move forward, we notice a giant stone
