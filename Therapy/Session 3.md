@@ -3,3 +3,4 @@
 	- That one friend who i dont want to interact with
 	- issue of telling mom my deficiencies? 
 		- Like glasses, and health issues, finger issue
+- Not sure what i might want from relationship, coz, is wanting the things I mentioned previously cant be a reason for relationships?
